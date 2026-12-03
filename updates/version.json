@@ -1,10 +1,11 @@
 {
-  "version": "2.36.2",
-  "zip": "https://esnutbear.github.io/chispalive/updates/ChispaLive-2.36.2.zip",
-  "sha256": "fcd42c72c23bffd02c8487d517555ca28657cd748a7cc696ebf0396ec43cceaa",
-  "sig": "9HnvRbOjgYupe3jFC2u+R4KWFGDeZPZJw19apABhVDcGORx5yV5oHQegHHZF3kPkMtBHX3cHEjBD7Osv17SIDQ==",
+  "version": "2.37.0",
+  "zip": "https://esnutbear.github.io/chispalive/updates/ChispaLive-2.37.0.zip",
+  "sha256": "7f4d3645c2eae735bb3370c761bcfd5c1583f509727b7bb709651521cb935cdc",
+  "sig": "C+xwD8SXhsTCDahET0coYKKMD6iRjzLy4ueA54GFp1fG97C2h5WIQjRAMdSPxUHDJDKXjWeIJNZssWvHLdzeBQ==",
   "notes": [
-    "🔐 Arreglado el error \"authenticate_websocket… whitelist\" al conectar con tu sesión de TikTok"
+    "🔑 Nuevo botón \"Iniciar sesión con TikTok\" en Ajustes → Conexión avanzada: se abre una ventana de TikTok, entras con QR o tu cuenta y ChispaLive guarda tu sesión solo. Sin copiar ni pegar nada",
+    "🔐 El modo manual (copiar y pegar) sigue disponible por si lo necesitas"
   ],
   "fecha": "2026-12-03"
 }
