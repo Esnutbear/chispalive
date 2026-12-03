@@ -1,12 +1,10 @@
 {
-  "version": "2.36.1",
-  "zip": "https://esnutbear.github.io/chispalive/updates/ChispaLive-2.36.1.zip",
-  "sha256": "efc4b0660e4e51860ba48b2764dd04ed33b1895ce621bd8cc69237108a7cfdfb",
-  "sig": "n/r7fJt4/Ax/LIcp1VlhXaHML7oWKrfopNkjKox3B1mzD37QvAq7wKlj6/0pwBsWPMajtwX6/D1oJnu9LXJ7AQ==",
+  "version": "2.36.2",
+  "zip": "https://esnutbear.github.io/chispalive/updates/ChispaLive-2.36.2.zip",
+  "sha256": "fcd42c72c23bffd02c8487d517555ca28657cd748a7cc696ebf0396ec43cceaa",
+  "sig": "9HnvRbOjgYupe3jFC2u+R4KWFGDeZPZJw19apABhVDcGORx5yV5oHQegHHZF3kPkMtBHX3cHEjBD7Osv17SIDQ==",
   "notes": [
-    "🔁 Si TikTok corta la conexión apenas entra, ChispaLive espera cada vez más antes de reintentar, así ya no te bloquean por \"demasiadas conexiones\"",
-    "💬 Mensaje claro cuando TikTok rechaza la entrada a tu sala",
-    "🔐 Nueva opción en Ajustes → Conexión avanzada: conectar con tu sesión de TikTok (se guarda solo en tu PC)"
+    "🔐 Arreglado el error \"authenticate_websocket… whitelist\" al conectar con tu sesión de TikTok"
   ],
   "fecha": "2026-12-03"
 }
