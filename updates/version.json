@@ -1,12 +1,14 @@
 {
-  "version": "2.38.1",
-  "zip": "https://esnutbear.github.io/chispalive/updates/ChispaLive-2.38.1.zip",
-  "sha256": "6d61561ddddbcd54dd829d367dc1a5cc900f8575b2babd93146beca6c5453015",
-  "sig": "nZLFmFZZsJASN/Anf8lcofKAlXiBjXrhpDn8rNl8dbExfv+WLb/fMUV9N0XFsQtysM8Kvw1pbJ95e0YDaIPaBw==",
+  "version": "2.38.2",
+  "zip": "https://esnutbear.github.io/chispalive/updates/ChispaLive-2.38.2.zip",
+  "sha256": "b59d06b8db1726e902ad81582d917d3576994e7450f99cb8fb1332301c2d1e5e",
+  "sig": "gUuFph9lwr8gvYWahOwXnnmMmEi4E+H6Zcy7kXpuppi7g+hDAJQoKzB5i5euHP62vUrXGVDjYM9qk8XCLdOICw==",
   "notes": [
-    "🔫 9 armas nuevas: 🍌 Plátano, 🪃 Bumerán, 🔨 Martillo, ❄️ Bola de nieve, 🔥 Lanzallamas, 💣 Granada, 🌩️ Rayo eléctrico, 🐉 Dragón y 🛸 Ovni",
-    "✨ Efectos nuevos: la bola de nieve congela, el lanzallamas y el dragón queman, el martillo empuja lejos y el rayo eléctrico le pega a 3 a la vez",
-    "🛸 El Ovni (5.000 monedas) es la más poderosa: rayo gigante desde el cielo"
+    "🏃 Los muñequitos se mueven suave, sin saltos, y ya no se ven borrosos",
+    "👥 Ya no se amontonan: cada uno ataca desde su lado y se separan",
+    "💥 Golpes con más impacto: se aplastan, retroceden y se ponen rojos (antes se ponían blancos)",
+    "📳 La pantalla tiembla según la fuerza del arma: poquito con la espada, fuerte con el meteorito o el ovni",
+    "📐 El overlay ahora entra completo en la vista previa y en OBS"
   ],
   "fecha": "2026-12-03"
 }
