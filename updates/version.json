@@ -1,13 +1,11 @@
 {
-  "version": "2.39.1",
-  "zip": "https://esnutbear.github.io/chispalive/updates/ChispaLive-2.39.1.zip",
-  "sha256": "a807f11decf8f2f9857f6a27a023a45eb8cfb98cd9bbd397eee70d9afa277696",
-  "sig": "FrE6qwyxwF1+6r7vm4jk7sjxp/MWkY/ZmAyH6/8Rp6+VVEye/WXea1WupUhaPQ/R4kDoqCFlp/aVuI0MqdRHDg==",
+  "version": "2.39.2",
+  "zip": "https://esnutbear.github.io/chispalive/updates/ChispaLive-2.39.2.zip",
+  "sha256": "1caff5a25618584279a5a27885a0c1277a296387c38d0706392fe8da4315c5f8",
+  "sig": "CGEVXPzUgetDtFJ7+Oi2Q5dV60FE6Jgl3/UB5JblSA7cmKUDQ1U0ZCHO/oU/7kJ5K7IgbNycuzCUcyOS+NtuAQ==",
   "notes": [
-    "📋 Debajo de la arena sale una barra con qué regalo mandar para entrar, mejorar el arma, revivir, ponerse escudo, soltar cajas con likes y cómo atacar, con la foto de cada regalo",
-    "📦 La barra de la caja se va llenando con los likes",
-    "✨ Cuando alguien revive, se pone escudo o cae una caja, su recuadro de la barra salta",
-    "👀 El título de la sala de espera ahora se lee bien en todos los mapas"
+    "📋 Cada recuadro de \"¿Cómo jugar?\" dice qué mandar y qué pasa: \"Manda 1 Doughnut · bloquea 3 golpes\", \"Cada 300 likes · cae arma, vida o escudo\", \"Manda 5 Rose · si te eliminan, vuelves a pelear\"…",
+    "📐 La barra ahora va en dos filas para que nada se corte"
   ],
   "fecha": "2026-12-03"
 }
