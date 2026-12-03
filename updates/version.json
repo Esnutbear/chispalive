@@ -1,11 +1,10 @@
 {
-  "version": "2.37.0",
-  "zip": "https://esnutbear.github.io/chispalive/updates/ChispaLive-2.37.0.zip",
-  "sha256": "7f4d3645c2eae735bb3370c761bcfd5c1583f509727b7bb709651521cb935cdc",
-  "sig": "C+xwD8SXhsTCDahET0coYKKMD6iRjzLy4ueA54GFp1fG97C2h5WIQjRAMdSPxUHDJDKXjWeIJNZssWvHLdzeBQ==",
+  "version": "2.37.1",
+  "zip": "https://esnutbear.github.io/chispalive/updates/ChispaLive-2.37.1.zip",
+  "sha256": "281f2b26d515230aeefe193ec34911ae3ed29830965dc2fd42ede45ebbb7b2af",
+  "sig": "L/wWy3+cQK1vdNTB/m4g34WWKQcoMldwQxyY5fAFICHSL/tGDEGrPaFmc+kZl1Yqqo1MAlohHJzclo1uNgVTDQ==",
   "notes": [
-    "🔑 Nuevo botón \"Iniciar sesión con TikTok\" en Ajustes → Conexión avanzada: se abre una ventana de TikTok, entras con QR o tu cuenta y ChispaLive guarda tu sesión solo. Sin copiar ni pegar nada",
-    "🔐 El modo manual (copiar y pegar) sigue disponible por si lo necesitas"
+    "🎰 Lucky Roll respeta \"Cada regalo cuenta como: 1 punto por regalo\": un regalo = una tirada, valga lo que valga"
   ],
   "fecha": "2026-12-03"
 }
