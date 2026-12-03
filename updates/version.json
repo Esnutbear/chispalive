@@ -1,20 +1,13 @@
 {
-  "version": "2.39.0",
-  "zip": "https://esnutbear.github.io/chispalive/updates/ChispaLive-2.39.0.zip",
-  "sha256": "24e255e065151d051a0d3c738f8f1b8ecc35673ccf9d6dcc6f1984cb03006cdc",
-  "sig": "+adBlKs5m+8rOl+po4R7nZzPt059X1HZ5wbEfysaR+6mzrAmScDkR0SmlP3w9zF8GlYvprbilfq1HxpO1OHVCA==",
+  "version": "2.39.1",
+  "zip": "https://esnutbear.github.io/chispalive/updates/ChispaLive-2.39.1.zip",
+  "sha256": "a807f11decf8f2f9857f6a27a023a45eb8cfb98cd9bbd397eee70d9afa277696",
+  "sig": "FrE6qwyxwF1+6r7vm4jk7sjxp/MWkY/ZmAyH6/8Rp6+VVEye/WXea1WupUhaPQ/R4kDoqCFlp/aVuI0MqdRHDg==",
   "notes": [
-    "✨ Revivir: si te eliminan, 5 rosas te devuelven a la pelea (puedes cambiar el regalo y cuántos)",
-    "🛡️ Escudo: un Doughnut te pone un escudo que aguanta 3 golpes",
-    "📦 Cajas de suministro: cada 300 likes cae una caja del cielo con arma, vida o escudo",
-    "🎯 !atacar @nombre: tu muñequito va directo por ese rival",
-    "🎬 Cámara lenta con zoom en el golpe final",
-    "🔥 Anuncios de rachas: ¡DOBLE KILL!, ¡TRIPLE!, ¡IMPARABLE!",
-    "⚔️ Duelo final: cuando quedan 2 salen frente a frente con un VS",
-    "🗺️ 5 mapas: pradera, desierto, nieve, volcán (con lava) y espacio",
-    "🏆 Ranking de la semana: más victorias y más eliminados",
-    "🔴🔵 Modo por equipos: rojos contra azules",
-    "Todo se activa o apaga en Juegos → Guerra de Muñequitos → ✨ Extras"
+    "📋 Debajo de la arena sale una barra con qué regalo mandar para entrar, mejorar el arma, revivir, ponerse escudo, soltar cajas con likes y cómo atacar, con la foto de cada regalo",
+    "📦 La barra de la caja se va llenando con los likes",
+    "✨ Cuando alguien revive, se pone escudo o cae una caja, su recuadro de la barra salta",
+    "👀 El título de la sala de espera ahora se lee bien en todos los mapas"
   ],
   "fecha": "2026-12-03"
 }
