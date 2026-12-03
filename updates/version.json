@@ -1,13 +1,12 @@
 {
-  "version": "2.38.0",
-  "zip": "https://esnutbear.github.io/chispalive/updates/ChispaLive-2.38.0.zip",
-  "sha256": "8989f9b7c1bc37be7265bd8f902451b19fa65201b733cb4667960cc2675092a0",
-  "sig": "Vji22jEAfqwDshw3GlCQ6ukrtJ3fEQR2YVF88q44ZgK5hXVzIqrQwFEW4xOlEkSOOy6/Mv+R4ioJtAU/LtyCBg==",
+  "version": "2.38.1",
+  "zip": "https://esnutbear.github.io/chispalive/updates/ChispaLive-2.38.1.zip",
+  "sha256": "6d61561ddddbcd54dd829d367dc1a5cc900f8575b2babd93146beca6c5453015",
+  "sig": "nZLFmFZZsJASN/Anf8lcofKAlXiBjXrhpDn8rNl8dbExfv+WLb/fMUV9N0XFsQtysM8Kvw1pbJ95e0YDaIPaBw==",
   "notes": [
-    "⚔️ Nuevo juego Guerra de Muñequitos: cada regalo mete a un muñequito a la arena con un arma según sus monedas (chancla, sartén, pistola de agua, arco, espada, rayo láser, bazuca y meteorito). Pelean solos y el último en pie gana",
-    "⬆️ Los regalos durante la pelea suben el arma y curan al muñequito",
-    "🌪️ Si la pelea se alarga llega la tormenta: todos pierden vida hasta que quede uno",
-    "🔧 Puedes cambiar cuántas monedas pide cada arma, la vida, la velocidad y más en Juegos → Guerra de Muñequitos"
+    "🔫 9 armas nuevas: 🍌 Plátano, 🪃 Bumerán, 🔨 Martillo, ❄️ Bola de nieve, 🔥 Lanzallamas, 💣 Granada, 🌩️ Rayo eléctrico, 🐉 Dragón y 🛸 Ovni",
+    "✨ Efectos nuevos: la bola de nieve congela, el lanzallamas y el dragón queman, el martillo empuja lejos y el rayo eléctrico le pega a 3 a la vez",
+    "🛸 El Ovni (5.000 monedas) es la más poderosa: rayo gigante desde el cielo"
   ],
   "fecha": "2026-12-03"
 }
