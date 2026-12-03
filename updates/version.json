@@ -1,14 +1,20 @@
 {
-  "version": "2.38.2",
-  "zip": "https://esnutbear.github.io/chispalive/updates/ChispaLive-2.38.2.zip",
-  "sha256": "b59d06b8db1726e902ad81582d917d3576994e7450f99cb8fb1332301c2d1e5e",
-  "sig": "gUuFph9lwr8gvYWahOwXnnmMmEi4E+H6Zcy7kXpuppi7g+hDAJQoKzB5i5euHP62vUrXGVDjYM9qk8XCLdOICw==",
+  "version": "2.39.0",
+  "zip": "https://esnutbear.github.io/chispalive/updates/ChispaLive-2.39.0.zip",
+  "sha256": "24e255e065151d051a0d3c738f8f1b8ecc35673ccf9d6dcc6f1984cb03006cdc",
+  "sig": "+adBlKs5m+8rOl+po4R7nZzPt059X1HZ5wbEfysaR+6mzrAmScDkR0SmlP3w9zF8GlYvprbilfq1HxpO1OHVCA==",
   "notes": [
-    "🏃 Los muñequitos se mueven suave, sin saltos, y ya no se ven borrosos",
-    "👥 Ya no se amontonan: cada uno ataca desde su lado y se separan",
-    "💥 Golpes con más impacto: se aplastan, retroceden y se ponen rojos (antes se ponían blancos)",
-    "📳 La pantalla tiembla según la fuerza del arma: poquito con la espada, fuerte con el meteorito o el ovni",
-    "📐 El overlay ahora entra completo en la vista previa y en OBS"
+    "✨ Revivir: si te eliminan, 5 rosas te devuelven a la pelea (puedes cambiar el regalo y cuántos)",
+    "🛡️ Escudo: un Doughnut te pone un escudo que aguanta 3 golpes",
+    "📦 Cajas de suministro: cada 300 likes cae una caja del cielo con arma, vida o escudo",
+    "🎯 !atacar @nombre: tu muñequito va directo por ese rival",
+    "🎬 Cámara lenta con zoom en el golpe final",
+    "🔥 Anuncios de rachas: ¡DOBLE KILL!, ¡TRIPLE!, ¡IMPARABLE!",
+    "⚔️ Duelo final: cuando quedan 2 salen frente a frente con un VS",
+    "🗺️ 5 mapas: pradera, desierto, nieve, volcán (con lava) y espacio",
+    "🏆 Ranking de la semana: más victorias y más eliminados",
+    "🔴🔵 Modo por equipos: rojos contra azules",
+    "Todo se activa o apaga en Juegos → Guerra de Muñequitos → ✨ Extras"
   ],
   "fecha": "2026-12-03"
 }
