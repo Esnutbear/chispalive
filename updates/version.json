@@ -1,10 +1,12 @@
 {
-  "version": "2.37.1",
-  "zip": "https://esnutbear.github.io/chispalive/updates/ChispaLive-2.37.1.zip",
-  "sha256": "281f2b26d515230aeefe193ec34911ae3ed29830965dc2fd42ede45ebbb7b2af",
-  "sig": "L/wWy3+cQK1vdNTB/m4g34WWKQcoMldwQxyY5fAFICHSL/tGDEGrPaFmc+kZl1Yqqo1MAlohHJzclo1uNgVTDQ==",
+  "version": "2.37.2",
+  "zip": "https://esnutbear.github.io/chispalive/updates/ChispaLive-2.37.2.zip",
+  "sha256": "58c08a118796900f1764085fde3968c90235f7384f47b05022a20ba633d3ba75",
+  "sig": "CzYxFSF9yS88m8uZc2fUfzcEaBgFEMCqRcxk2AvOA/z8Ovr6tq0N9529ESOd4jlmS9gCsdgl9bBwlHzVAxXmBA==",
   "notes": [
-    "🎰 Lucky Roll respeta \"Cada regalo cuenta como: 1 punto por regalo\": un regalo = una tirada, valga lo que valga"
+    "🔑 Si TikTok pide iniciar sesión para entrar a tu sala, ChispaLive abre sola la ventana de TikTok: inicias sesión y se conecta solo",
+    "🎰 Lucky Roll: al apagar el juego ya no sigue tirando los giros que quedaron en cola",
+    "✅ Revisión completa: panel, 34 overlays y los 31 juegos probados sin errores"
   ],
   "fecha": "2026-12-03"
 }
