@@ -1,14 +1,12 @@
 {
-  "version": "2.40.0",
-  "zip": "https://esnutbear.github.io/chispalive/updates/ChispaLive-2.40.0.zip",
-  "sha256": "688d0574aacf2d7260d9e3fa07dbb4e686f954d7eb1cbbf40caa87270edf46d1",
-  "sig": "Ns0NVtdtY2PJYL3L8XJ674RVJJdSvD74V5b0gf1G9rr6OFFfoapkV8IHwRnxnXyC8NQJ6RahjV+lWPV1vLhLAw==",
+  "version": "2.40.1",
+  "zip": "https://esnutbear.github.io/chispalive/updates/ChispaLive-2.40.1.zip",
+  "sha256": "a0e07055ca8ebc0865a15609697d7bc07c387ee765fccf82471c018b411ff082",
+  "sig": "4atSPnnDEd4JkG+sTJ1v+LB6JzhcBRTuJ/JuOjuEaSmyBNI4YraPEhg42JwK/ESb7wAQOrhpZVh3fbswNVZYBQ==",
   "notes": [
-    "🎨 Muñequitos rediseñados: cuerpo con hombros, brazos, manos, piernas y botas que se mueven de verdad, con contorno y sombras",
-    "🛡️ El equipo cambia según el arma: ropa normal, soldado con vincha y chaleco, caballero con armadura y casco de acero, y leyenda con armadura dorada, capa y corona",
-    "🗡️ Las 17 armas ahora están dibujadas y se ven igual en todas las PC: sartén, espada, martillo, pistolas, bazuca al hombro, bastones mágicos…",
-    "🏃 Caminan moviendo brazos y piernas, levantan el arma antes de pegar, retroceden al disparar y celebran con los brazos arriba al ganar",
-    "🔴🔵 En modo por equipos la ropa es roja o azul"
+    "💥 Las armas caras ahora pegan mucho más: espada 18, bazuca 40, meteorito 60, dragón 75 y el 🛸 ovni 120 (casi de un golpe)",
+    "📈 El daño también crece con tus monedas: cada vez que duplicas lo que pide tu arma, pegas +50% (hasta x3). Al lado del nombre sale 💥x1.5, 💥x2…",
+    "📋 La lista de armas de abajo ahora muestra el daño de cada una, para que el chat vea que vale la pena donar"
   ],
   "fecha": "2026-12-04"
 }
