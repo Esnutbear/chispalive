@@ -1,12 +1,13 @@
 {
-  "version": "2.40.1",
-  "zip": "https://esnutbear.github.io/chispalive/updates/ChispaLive-2.40.1.zip",
-  "sha256": "a0e07055ca8ebc0865a15609697d7bc07c387ee765fccf82471c018b411ff082",
-  "sig": "4atSPnnDEd4JkG+sTJ1v+LB6JzhcBRTuJ/JuOjuEaSmyBNI4YraPEhg42JwK/ESb7wAQOrhpZVh3fbswNVZYBQ==",
+  "version": "2.40.2",
+  "zip": "https://esnutbear.github.io/chispalive/updates/ChispaLive-2.40.2.zip",
+  "sha256": "a44631337979be673906830708cf6240ef7b0126ab8a0129245df8a75c2cf7bf",
+  "sig": "iCegkLtDSs3mzUGZLmKMDknZTwhfS9Nk8eBRS9J41OjKiRJ8BTVF4vMKC7OWDrfQo88AHYXFW7BEJRZwy3YiAA==",
   "notes": [
-    "💥 Las armas caras ahora pegan mucho más: espada 18, bazuca 40, meteorito 60, dragón 75 y el 🛸 ovni 120 (casi de un golpe)",
-    "📈 El daño también crece con tus monedas: cada vez que duplicas lo que pide tu arma, pegas +50% (hasta x3). Al lado del nombre sale 💥x1.5, 💥x2…",
-    "📋 La lista de armas de abajo ahora muestra el daño de cada una, para que el chat vea que vale la pena donar"
+    "🎯 Acciones → \"Valor del regalo\": nueva opción \"Solo regalos de exactamente ese valor\" y botón \"Que suene SOLO un regalo\". Antes, poner 1 moneda hacía que sonara con TODOS los regalos",
+    "🎁 Acciones → \"Alguien canjea puntos\": ahora eliges QUÉ canje la activa (Saludo, tubo…)",
+    "⭐ Puntos → Canjes: botón \"＋ Crear sonido / alerta\" para hacer el sonido, el GIF o la voz de cada canje ahí mismo, y ✏️ para editarlo",
+    "✅ Al canjear se descuentan los puntos; si no le alcanzan, no pasa nada y le sale \"no te alcanza\""
   ],
   "fecha": "2026-12-04"
 }
