@@ -1,11 +1,14 @@
 {
-  "version": "2.39.3",
-  "zip": "https://esnutbear.github.io/chispalive/updates/ChispaLive-2.39.3.zip",
-  "sha256": "fbd504ec5b6188c687d6d6009ae61498a91c411e784db96d683657e74e48750a",
-  "sig": "k3huHNMC/Xw3lNEqFV42XNBwlCIfAnBASS9Ygw6XHunv8ar73Pj8kJB/sw775dAazw4W+bXL60DCTer0rCpABA==",
+  "version": "2.40.0",
+  "zip": "https://esnutbear.github.io/chispalive/updates/ChispaLive-2.40.0.zip",
+  "sha256": "688d0574aacf2d7260d9e3fa07dbb4e686f954d7eb1cbbf40caa87270edf46d1",
+  "sig": "Ns0NVtdtY2PJYL3L8XJ674RVJJdSvD74V5b0gf1G9rr6OFFfoapkV8IHwRnxnXyC8NQJ6RahjV+lWPV1vLhLAw==",
   "notes": [
-    "🔧 La barra \"¿Cómo jugar?\" de la vista previa ahora muestra el regalo y los golpes del escudo, el regalo y la cantidad para revivir y los likes de la caja que tú elegiste (antes salían Doughnut y Rose fijos)",
-    "⚡ Se actualiza al instante cuando cambias algo en Extras"
+    "🎨 Muñequitos rediseñados: cuerpo con hombros, brazos, manos, piernas y botas que se mueven de verdad, con contorno y sombras",
+    "🛡️ El equipo cambia según el arma: ropa normal, soldado con vincha y chaleco, caballero con armadura y casco de acero, y leyenda con armadura dorada, capa y corona",
+    "🗡️ Las 17 armas ahora están dibujadas y se ven igual en todas las PC: sartén, espada, martillo, pistolas, bazuca al hombro, bastones mágicos…",
+    "🏃 Caminan moviendo brazos y piernas, levantan el arma antes de pegar, retroceden al disparar y celebran con los brazos arriba al ganar",
+    "🔴🔵 En modo por equipos la ropa es roja o azul"
   ],
-  "fecha": "2026-12-03"
+  "fecha": "2026-12-04"
 }
