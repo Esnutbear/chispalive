@@ -1,13 +1,11 @@
 {
-  "version": "2.40.2",
-  "zip": "https://esnutbear.github.io/chispalive/updates/ChispaLive-2.40.2.zip",
-  "sha256": "a44631337979be673906830708cf6240ef7b0126ab8a0129245df8a75c2cf7bf",
-  "sig": "iCegkLtDSs3mzUGZLmKMDknZTwhfS9Nk8eBRS9J41OjKiRJ8BTVF4vMKC7OWDrfQo88AHYXFW7BEJRZwy3YiAA==",
+  "version": "2.40.3",
+  "zip": "https://esnutbear.github.io/chispalive/updates/ChispaLive-2.40.3.zip",
+  "sha256": "31cff880871db4b99a1b2e4c41124fe85f8f1c300c796527e23a77677a51a1d2",
+  "sig": "oV4ZGqJ/BoLiUgtf7+EgGbh4yff8YqPSietD7GbX54Ctkvsqect7nJlyTWHbu1cs5rxnqZNPrWCa4IvF+YtwDg==",
   "notes": [
-    "🎯 Acciones → \"Valor del regalo\": nueva opción \"Solo regalos de exactamente ese valor\" y botón \"Que suene SOLO un regalo\". Antes, poner 1 moneda hacía que sonara con TODOS los regalos",
-    "🎁 Acciones → \"Alguien canjea puntos\": ahora eliges QUÉ canje la activa (Saludo, tubo…)",
-    "⭐ Puntos → Canjes: botón \"＋ Crear sonido / alerta\" para hacer el sonido, el GIF o la voz de cada canje ahí mismo, y ✏️ para editarlo",
-    "✅ Al canjear se descuentan los puntos; si no le alcanzan, no pasa nada y le sale \"no te alcanza\""
+    "🔧 Los números de los ajustes (por ejemplo, Puntos → cuántos puntos gana cada cosa) a veces salían en blanco y no se podían cambiar. Ahora cada número se muestra siempre",
+    "➕ Los botones + y − funcionan aunque el panel se esté recargando después de una actualización"
   ],
   "fecha": "2026-12-04"
 }
