@@ -1,14 +1,12 @@
 {
-  "version": "2.42.0",
-  "zip": "https://esnutbear.github.io/chispalive/updates/ChispaLive-2.42.0.zip",
-  "sha256": "b2bd56a1d561368df677f7472b4118f9b14a240f69890c121c7ab0688a287057",
-  "sig": "kgd3HYoh/N2F6rkjikSrnNYUGH4VaerEvLMeTsYppR67WFPnlkJnSYRYCc8UhgW6USoB/RDADfCw7CNRlgqECA==",
+  "version": "2.42.1",
+  "zip": "https://esnutbear.github.io/chispalive/updates/ChispaLive-2.42.1.zip",
+  "sha256": "2d9cdb8f401e83c9090dbeb0bc022ad681105298e49be0dc99e32388f12c5d21",
+  "sig": "15yva0fK0u7lvNVOyEpeavtBQQAnsgr2wEdLC8Ie7A5A7jt4IKZQzlnHNhMjrD5NbAsLFR3ABE1yp6UG1U8zCw==",
   "notes": [
-    "😂 35 sonidos nuevos de memes y sustos: bruh, bonk, grito, susto, boom dramático, bocina, pedo, grillos, ¡qué buenooo!, ¡vamooos!, wooow, GG, muajaja, ¡hola, mi rey! y más",
-    "🎮 Los momentos importantes de los juegos (ganar, perder, explotar, eliminar) ahora suenan con memes. En 🔊 Sonidos de cualquier juego puedes elegir 😂 Memes o 🎵 Clásicos para todos de una vez",
-    "🎁 Cofres: las Chispas salen el 95 % de las veces; los días, sonidos y diseños ahora son premios raros de verdad",
-    "🎨 Diseños de la tienda más llamativos: partículas con brillo, explosión con onda de choque en cada regalo y tarjetas exclusivas con borde que brilla",
-    "⚡ Los diseños ya no traban: todo se dibuja en un solo lienzo a 30 cuadros por segundo y en la tienda solo se mueve la vista previa que tienes encima"
+    "🔊 Los sonidos meme sonaban saturados (rotos) en algunos casos: ahora todos vienen nivelados al mismo volumen y sin distorsión",
+    "🗣️ Las voces (bruh, ¡qué buenooo!, wooow…) ya no se cortan al principio",
+    "🔄 El panel se recarga solo cuando ChispaLive se actualiza; antes se quedaba con la versión vieja y los sonidos nuevos no se podían elegir ni escuchar hasta reiniciarlo"
   ],
   "fecha": "2026-12-05"
 }
