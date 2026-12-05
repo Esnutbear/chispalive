@@ -1,10 +1,10 @@
 {
-  "version": "2.45.1",
-  "zip": "https://esnutbear.github.io/chispalive/updates/ChispaLive-2.45.1.zip",
-  "sha256": "c9c3ad5697990cd5f06495687d34b361dd0981e7406d08f64e0d7ba90822d23d",
-  "sig": "i7vysjzZFhE2EHzc4DluuGtKMhido/9/27GOA8gXSPuLbrX7dq4qv9XK75jleDRcMajxRb0WYDEDOVUJGoHWAw==",
+  "version": "2.45.2",
+  "zip": "https://esnutbear.github.io/chispalive/updates/ChispaLive-2.45.2.zip",
+  "sha256": "27cf5f372e99b24ce6f3883751b45967cb8e2dd50138aded3db63db887350fcf",
+  "sig": "zjxaPwvyiyubW6ttf+TRSagpdfsYhZ68HIgfRlGqPDEuK07Ee0r+4aDGNhRp1qtdSqIV6zEUIu9Ux+PT4i1GDw==",
   "notes": [
-    "📍 En ⭐ Puntos y niveles, cada canje con alerta tiene \"📍 Dónde sale la alerta\": en cualquier parte (como Twitch / Kick), centro, arriba, abajo o en una esquina (se había perdido en la 2.45.0)"
+    "🔎 Las alertas que salen en cualquier parte ahora se ven bien grandes y se adaptan a tu pantalla (también en vertical 1080×1920): GIF casi a media pantalla y letras más grandes"
   ],
   "fecha": "2026-12-05"
 }
