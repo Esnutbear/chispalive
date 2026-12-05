@@ -1,11 +1,14 @@
 {
-  "version": "2.40.3",
-  "zip": "https://esnutbear.github.io/chispalive/updates/ChispaLive-2.40.3.zip",
-  "sha256": "31cff880871db4b99a1b2e4c41124fe85f8f1c300c796527e23a77677a51a1d2",
-  "sig": "oV4ZGqJ/BoLiUgtf7+EgGbh4yff8YqPSietD7GbX54Ctkvsqect7nJlyTWHbu1cs5rxnqZNPrWCa4IvF+YtwDg==",
+  "version": "2.41.0",
+  "zip": "https://esnutbear.github.io/chispalive/updates/ChispaLive-2.41.0.zip",
+  "sha256": "28ef7df2d5cf8bca7ed472ca0b7a939fd0b69815c161d2b9552361a47526eb61",
+  "sig": "t8T283F4pK/MSsbBAqpa6dwtxASkz0q5EkiQFLrNC5x57Qv3E2RxRa4Gl9zLyEj4mXgNh7rt4WrcdVmVrT7MAQ==",
   "notes": [
-    "🔧 Los números de los ajustes (por ejemplo, Puntos → cuántos puntos gana cada cosa) a veces salían en blanco y no se podían cambiar. Ahora cada número se muestra siempre",
-    "➕ Los botones + y − funcionan aunque el panel se esté recargando después de una actualización"
+    "😂 35 sonidos nuevos de memes y sustos: bruh, bonk, grito, susto, boom dramático, bocina, pedo, grillos, ¡qué buenooo!, ¡vamooos!, wooow, GG, muajaja, ¡hola, mi rey! y más",
+    "🎮 Los momentos importantes de los juegos (ganar, perder, explotar, eliminar) ahora suenan con memes. En 🔊 Sonidos de cualquier juego puedes elegir 😂 Memes o 🎵 Clásicos para todos de una vez",
+    "🎁 Cofres: las Chispas salen el 95 % de las veces; los días, sonidos y diseños ahora son premios raros de verdad",
+    "🎨 Diseños de la tienda más llamativos: partículas con brillo, explosión con onda de choque en cada regalo y tarjetas exclusivas con borde que brilla",
+    "⚡ Los diseños ya no traban: todo se dibuja en un solo lienzo a 30 cuadros por segundo y en la tienda solo se mueve la vista previa que tienes encima"
   ],
-  "fecha": "2026-12-04"
+  "fecha": "2026-12-05"
 }
