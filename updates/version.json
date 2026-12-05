@@ -1,10 +1,10 @@
 {
-  "version": "2.45.2",
-  "zip": "https://esnutbear.github.io/chispalive/updates/ChispaLive-2.45.2.zip",
-  "sha256": "27cf5f372e99b24ce6f3883751b45967cb8e2dd50138aded3db63db887350fcf",
-  "sig": "zjxaPwvyiyubW6ttf+TRSagpdfsYhZ68HIgfRlGqPDEuK07Ee0r+4aDGNhRp1qtdSqIV6zEUIu9Ux+PT4i1GDw==",
+  "version": "2.45.3",
+  "zip": "https://esnutbear.github.io/chispalive/updates/ChispaLive-2.45.3.zip",
+  "sha256": "82865f82cda01f8e6f8b9a4e54ad81e3b5d584384128c3c0ef9ac0862cab82a9",
+  "sig": "HTqMnaz00DlmpVNR+f5AOEJRgBp37ISAUF6DUI3VisW6oC7ck8aVzYDwAV331s2Tg85tRUgr+adWW7DEirXNBg==",
   "notes": [
-    "🔎 Las alertas que salen en cualquier parte ahora se ven bien grandes y se adaptan a tu pantalla (también en vertical 1080×1920): GIF casi a media pantalla y letras más grandes"
+    "🖥️ Ahora puedes tener hasta 20 pantallas de acciones (antes 8), para repartir más alertas y efectos"
   ],
   "fecha": "2026-12-05"
 }
