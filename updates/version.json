@@ -1,12 +1,12 @@
 {
-  "version": "2.43.0",
-  "zip": "https://esnutbear.github.io/chispalive/updates/ChispaLive-2.43.0.zip",
-  "sha256": "b5be11c3403e50033ecca98004778670019f56b0599baf15befae5cbc1cc2e71",
-  "sig": "icMgUh7D4FccelsUxiohpgznk20wrTuFz+HFO5oyBBjPWw28Ydcqe6Q/4297xmcGLQnBNOBBg/WahzkCbxtJCA==",
+  "version": "2.44.0",
+  "zip": "https://esnutbear.github.io/chispalive/updates/ChispaLive-2.44.0.zip",
+  "sha256": "f6918274a2fffa098eb6f79fd5b5b5d8a82cd8caa2ca4513c2bb24b275c7ab34",
+  "sig": "j852t2c/OSNOd4M+6GyvGxVDOMTfPAZWxOVu1026aveYH+SYJ3eCOmwlwinkO37Pr4yu8frRn8kGe2i/q7xgAQ==",
   "notes": [
-    "🎙️ Voces nuevas con mejor audio: las de inglés con voz gringa natural (Bruh, GG, Let's gooo, Wooow, Oh my god…) y las de español con una voz latina neutra",
-    "➕ 14 frases nuevas en inglés: Easy!, No way!, What?!, Oh no!, That's insane!, Clutch!, Winner winner!, You died, Oops!, Ouch!, Bye bye!, Thank you so much!, Welcome to the stream! y Hello there! (68 sonidos en total)",
-    "🔎 Buscador de memes: en 🔊 Sonidos de cada juego y en las acciones con sonido escribes lo que buscas (bruh, vine boom, risa…) y se abre MyInstants. Lo descargas y lo pones con 📁 Subir mi sonido"
+    "🎲 Cuando alguien canjea sus puntos, la alerta sale en un lugar al azar de la pantalla, sin que tengas que acomodar nada",
+    "👥 Si varios canjean a la vez, salen juntas (hasta 4) y cada una busca un sitio libre para no taparse",
+    "📍 En cada alerta de 🎯 Acciones puedes elegir dónde sale: en cualquier parte, centro, arriba, abajo, a los lados o en una esquina. Las demás alertas siguen saliendo en el centro como antes"
   ],
   "fecha": "2026-12-05"
 }
