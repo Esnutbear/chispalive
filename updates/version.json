@@ -1,12 +1,13 @@
 {
-  "version": "2.42.1",
-  "zip": "https://esnutbear.github.io/chispalive/updates/ChispaLive-2.42.1.zip",
-  "sha256": "2d9cdb8f401e83c9090dbeb0bc022ad681105298e49be0dc99e32388f12c5d21",
-  "sig": "15yva0fK0u7lvNVOyEpeavtBQQAnsgr2wEdLC8Ie7A5A7jt4IKZQzlnHNhMjrD5NbAsLFR3ABE1yp6UG1U8zCw==",
+  "version": "2.42.2",
+  "zip": "https://esnutbear.github.io/chispalive/updates/ChispaLive-2.42.2.zip",
+  "sha256": "33afce359a59ba03fdba6ee75d4db8dd40c285bf024c1f6425498ff032ce02cb",
+  "sig": "QpYeAOBym2Hcduu2BWQuMwHdJnkD3Tom/gJ6DSM5WAf2XH9RhpSLS+3qxGtHnWwXLeUPzbyr+uK48L27j6s5Ag==",
   "notes": [
-    "🔊 Los sonidos meme sonaban saturados (rotos) en algunos casos: ahora todos vienen nivelados al mismo volumen y sin distorsión",
-    "🗣️ Las voces (bruh, ¡qué buenooo!, wooow…) ya no se cortan al principio",
-    "🔄 El panel se recarga solo cuando ChispaLive se actualiza; antes se quedaba con la versión vieja y los sonidos nuevos no se podían elegir ni escuchar hasta reiniciarlo"
+    "🗣️ Todas las voces se rehicieron con una voz peruana natural: se entienden mucho mejor y ya no suenan a robot",
+    "➕ 19 frases nuevas: ¡Gracias, mi rey!, ¡Bienvenido al live!, ¡Golazo!, ¡Ganaste!, ¡Perdiste!, ¡Eliminado!, ¡Uy, casi!, ¡No puede ser!, ¡Qué miedo!, ¡Se viene, se viene!, ¡Tremendo regalo!, ¡Increíble!, ¡Felicidades!, ¡Qué suerte!, ¡Let's go!, ¡Game over!, ¡Atención!, ¿Qué pasó? y ¡Corre, corre! (54 sonidos en total)",
+    "🎮 Los juegos usan las frases nuevas en sus momentos: ¡Golazo! en Penales, ¡Eliminado! cuando alguien sale, ¡Uy, casi! cuando faltó poco, ¡Gracias, mi rey! en los canjes…",
+    "🔇 Se quitó el \"grito\" que sonaba raro (si lo usabas, ahora suena el susto)"
   ],
   "fecha": "2026-12-05"
 }
