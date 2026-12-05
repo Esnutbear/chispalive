@@ -1,12 +1,10 @@
 {
-  "version": "2.44.0",
-  "zip": "https://esnutbear.github.io/chispalive/updates/ChispaLive-2.44.0.zip",
-  "sha256": "f6918274a2fffa098eb6f79fd5b5b5d8a82cd8caa2ca4513c2bb24b275c7ab34",
-  "sig": "j852t2c/OSNOd4M+6GyvGxVDOMTfPAZWxOVu1026aveYH+SYJ3eCOmwlwinkO37Pr4yu8frRn8kGe2i/q7xgAQ==",
+  "version": "2.44.1",
+  "zip": "https://esnutbear.github.io/chispalive/updates/ChispaLive-2.44.1.zip",
+  "sha256": "176a8a610f82604110e6edf14ea644c1ed1e46498693370628740872eb8ce0a5",
+  "sig": "iL/l54Q/U5D+ct5b3ShK9Z5/68CM8mmShe6FZ8lXK+CtGjqh3u+6YLwWPyAhh+NkhYz+cd/Py6FlyGaSlPa8AA==",
   "notes": [
-    "🎲 Cuando alguien canjea sus puntos, la alerta sale en un lugar al azar de la pantalla, sin que tengas que acomodar nada",
-    "👥 Si varios canjean a la vez, salen juntas (hasta 4) y cada una busca un sitio libre para no taparse",
-    "📍 En cada alerta de 🎯 Acciones puedes elegir dónde sale: en cualquier parte, centro, arriba, abajo, a los lados o en una esquina. Las demás alertas siguen saliendo en el centro como antes"
+    "📍 En ⭐ Puntos y niveles, cada canje con alerta tiene ahora \"📍 Dónde sale la alerta\" a la vista: en cualquier parte (como Twitch / Kick), centro, arriba, abajo o en una esquina"
   ],
   "fecha": "2026-12-05"
 }
