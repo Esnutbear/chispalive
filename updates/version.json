@@ -1,10 +1,10 @@
 {
-  "version": "2.44.1",
-  "zip": "https://esnutbear.github.io/chispalive/updates/ChispaLive-2.44.1.zip",
-  "sha256": "176a8a610f82604110e6edf14ea644c1ed1e46498693370628740872eb8ce0a5",
-  "sig": "iL/l54Q/U5D+ct5b3ShK9Z5/68CM8mmShe6FZ8lXK+CtGjqh3u+6YLwWPyAhh+NkhYz+cd/Py6FlyGaSlPa8AA==",
+  "version": "2.45.1",
+  "zip": "https://esnutbear.github.io/chispalive/updates/ChispaLive-2.45.1.zip",
+  "sha256": "c9c3ad5697990cd5f06495687d34b361dd0981e7406d08f64e0d7ba90822d23d",
+  "sig": "i7vysjzZFhE2EHzc4DluuGtKMhido/9/27GOA8gXSPuLbrX7dq4qv9XK75jleDRcMajxRb0WYDEDOVUJGoHWAw==",
   "notes": [
-    "📍 En ⭐ Puntos y niveles, cada canje con alerta tiene ahora \"📍 Dónde sale la alerta\" a la vista: en cualquier parte (como Twitch / Kick), centro, arriba, abajo o en una esquina"
+    "📍 En ⭐ Puntos y niveles, cada canje con alerta tiene \"📍 Dónde sale la alerta\": en cualquier parte (como Twitch / Kick), centro, arriba, abajo o en una esquina (se había perdido en la 2.45.0)"
   ],
   "fecha": "2026-12-05"
 }
