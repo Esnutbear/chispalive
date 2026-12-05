@@ -1,13 +1,12 @@
 {
-  "version": "2.42.2",
-  "zip": "https://esnutbear.github.io/chispalive/updates/ChispaLive-2.42.2.zip",
-  "sha256": "33afce359a59ba03fdba6ee75d4db8dd40c285bf024c1f6425498ff032ce02cb",
-  "sig": "QpYeAOBym2Hcduu2BWQuMwHdJnkD3Tom/gJ6DSM5WAf2XH9RhpSLS+3qxGtHnWwXLeUPzbyr+uK48L27j6s5Ag==",
+  "version": "2.43.0",
+  "zip": "https://esnutbear.github.io/chispalive/updates/ChispaLive-2.43.0.zip",
+  "sha256": "b5be11c3403e50033ecca98004778670019f56b0599baf15befae5cbc1cc2e71",
+  "sig": "icMgUh7D4FccelsUxiohpgznk20wrTuFz+HFO5oyBBjPWw28Ydcqe6Q/4297xmcGLQnBNOBBg/WahzkCbxtJCA==",
   "notes": [
-    "🗣️ Todas las voces se rehicieron con una voz peruana natural: se entienden mucho mejor y ya no suenan a robot",
-    "➕ 19 frases nuevas: ¡Gracias, mi rey!, ¡Bienvenido al live!, ¡Golazo!, ¡Ganaste!, ¡Perdiste!, ¡Eliminado!, ¡Uy, casi!, ¡No puede ser!, ¡Qué miedo!, ¡Se viene, se viene!, ¡Tremendo regalo!, ¡Increíble!, ¡Felicidades!, ¡Qué suerte!, ¡Let's go!, ¡Game over!, ¡Atención!, ¿Qué pasó? y ¡Corre, corre! (54 sonidos en total)",
-    "🎮 Los juegos usan las frases nuevas en sus momentos: ¡Golazo! en Penales, ¡Eliminado! cuando alguien sale, ¡Uy, casi! cuando faltó poco, ¡Gracias, mi rey! en los canjes…",
-    "🔇 Se quitó el \"grito\" que sonaba raro (si lo usabas, ahora suena el susto)"
+    "🎙️ Voces nuevas con mejor audio: las de inglés con voz gringa natural (Bruh, GG, Let's gooo, Wooow, Oh my god…) y las de español con una voz latina neutra",
+    "➕ 14 frases nuevas en inglés: Easy!, No way!, What?!, Oh no!, That's insane!, Clutch!, Winner winner!, You died, Oops!, Ouch!, Bye bye!, Thank you so much!, Welcome to the stream! y Hello there! (68 sonidos en total)",
+    "🔎 Buscador de memes: en 🔊 Sonidos de cada juego y en las acciones con sonido escribes lo que buscas (bruh, vine boom, risa…) y se abre MyInstants. Lo descargas y lo pones con 📁 Subir mi sonido"
   ],
   "fecha": "2026-12-05"
 }
